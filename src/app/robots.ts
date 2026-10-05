@@ -1,6 +1,8 @@
 import type { MetadataRoute } from "next";
 
-const siteUrl = "https://whitetigerpizzacurry.com";
+export const dynamic = "force-static";
+
+const siteUrl = "https://www.whitetigerpizzacurry.com";
 
 export default function robots(): MetadataRoute.Robots {
   return {

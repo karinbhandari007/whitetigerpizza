@@ -24,12 +24,12 @@ const LATEST = "/hero/latest";
 // each a distinct shape/sway so a row of dishes doesn't read as one wisp
 // copy pasted five times.
 const STEAM_WISPS = [
-  { src: `${HERO}/steam-wisp-0.png`, aspect: "1000/1500" },
-  { src: `${HERO}/steam-wisp-1.png`, aspect: "1000/1500" },
-  { src: `${HERO}/steam-wisp-2.png`, aspect: "1000/1500" },
-  { src: `${HERO}/steam-wisp-3.png`, aspect: "1000/1500" },
-  { src: `${HERO}/steam-wisp-4.png`, aspect: "1000/1500" },
-  { src: `${HERO}/steam-wisp-5.png`, aspect: "1000/1500" },
+  { src: `${HERO}/steam-wisp-0.png`, aspect: "800/1500" },
+  { src: `${HERO}/steam-wisp-1.png`, aspect: "800/1500" },
+  { src: `${HERO}/steam-wisp-2.png`, aspect: "800/1500" },
+  { src: `${HERO}/steam-wisp-3.png`, aspect: "800/1500" },
+  { src: `${HERO}/steam-wisp-4.png`, aspect: "800/1500" },
+  { src: `${HERO}/steam-wisp-5.png`, aspect: "800/1500" },
 ] as const;
 
 // Each dish is two nested elements: the outer wrapper carries the
