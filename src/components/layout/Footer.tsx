@@ -52,6 +52,17 @@ export function Footer() {
             <p className="max-w-xs text-sm leading-relaxed text-stone-400">
               {restaurantInfo.tagline}
             </p>
+            <div className="flex flex-col gap-3">
+              <Link
+                href={restaurantInfo.orderOnlineSliceHref}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex w-fit items-center gap-2 border border-gold-400/40 px-5 py-3 text-sm text-gold-300 transition-all duration-300 hover:border-gold-300 hover:bg-gold-400/10"
+              >
+                Order From Slice
+                <span aria-hidden="true">↗</span>
+              </Link>
+            </div>
             <div className="mt-2 flex items-center gap-3">
               {restaurantInfo.social.map((item) => {
                 const Icon = socialIcons[item.id as keyof typeof socialIcons];

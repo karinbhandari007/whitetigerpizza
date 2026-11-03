@@ -11,12 +11,13 @@ export function DarkMap({ className }: { className?: string }) {
       )}
     >
       <iframe
-        src={restaurantInfo.mapEmbedSrc}
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3109.0158747144096!2d-77.62838372404514!3d38.80918955190406!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89b6663ed9b3a43d%3A0x4e7906afdc065683!2s6826%20Piedmont%20Center%20Plaza%2C%20Gainesville%2C%20VA%2020155%2C%20USA!5e0!3m2!1sen!2snp!4v1793744817267!5m2!1sen!2snp"
         title={`Map showing the location of ${restaurantInfo.name}`}
+        width="600"
+        height="450"
         loading="lazy"
         className="h-full min-h-64 w-full grayscale-0"
-        referrerPolicy="no-referrer-when-downgrade"
-      />
+      ></iframe>
       <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-charcoal-950/40 via-transparent to-transparent" />
       <a
         href={restaurantInfo.mapDirectionsHref}

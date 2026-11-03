@@ -50,7 +50,7 @@ export const signatureDishImages: Record<string, CuratedImage> = {
     alt: "A fresh pizza, one of the chef's evolving seasonal specials",
   },
   freshIngredients: {
-    src: unsplash("1775433205046-86e060feff06"),
+    src: unsplash("1716816211590-c15a328a5ff0"),
     alt: "Sacks of vibrant whole spices at the market",
   },
   houseFavorites: {
@@ -127,7 +127,7 @@ export const galleryImages: (CuratedImage & {
   {
     id: "g5",
     category: "Fresh Ingredients",
-    src: unsplash("1775433205046-86e060feff06"),
+    src: unsplash("1716816211590-c15a328a5ff0"),
     alt: "Sacks of vibrant whole spices at the market",
   },
   {

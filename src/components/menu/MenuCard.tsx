@@ -9,15 +9,15 @@ export function MenuCard({ item }: { item: MenuItem }) {
       <CornerFlourishMotif className="absolute -bottom-px -left-px h-6 w-6 -scale-y-100 text-gold-400/40 transition-opacity duration-300 group-hover:text-gold-400/70" />
       <CornerFlourishMotif className="absolute -bottom-px -right-px h-6 w-6 -scale-x-100 -scale-y-100 text-gold-400/40 transition-opacity duration-300 group-hover:text-gold-400/70" />
 
-      <div className="flex items-baseline gap-3">
-        <h3 className="whitespace-nowrap font-display text-xl font-light text-ivory-100">
+      <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
+        <h3 className="font-display text-xl font-light leading-tight text-ivory-100">
           {item.name}
         </h3>
         <span
           aria-hidden="true"
-          className="mb-1 flex-1 border-b border-dotted border-gold-500/35"
+          className="mb-1 hidden min-w-4 flex-1 border-b border-dotted border-gold-500/35 sm:block"
         />
-        <span className="shrink-0 font-display text-lg italic text-gold-300">
+        <span className="w-full font-display text-base italic leading-relaxed text-gold-300 sm:w-auto sm:text-lg">
           {item.price}
         </span>
       </div>

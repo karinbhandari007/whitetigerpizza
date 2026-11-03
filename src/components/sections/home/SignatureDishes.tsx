@@ -12,28 +12,37 @@ import { SectionHeading } from "@/components/ui/SectionHeading";
 const dishes = [
   {
     key: "pizzas",
-    title: "Handcrafted Pizzas",
-    description: "Slow-fermented dough, wood-fired to a blistered, smoky crust.",
+    title: "Butter Chicken Pizza",
+    img: "https://slice-menu-assets-prod.imgix.net/production/55361858-0814-4edd-8ca1-3c65a2c9198f/1790843173_628b07e8f4?fit=crop&w=4000&h=2500",
+    description: `Creamy Butter Sauce, Butter Chicken, Cilantro, Mozzarella Cheese. From $13.99`,
   },
   {
     key: "curries",
-    title: "Authentic Indian Curries",
-    description: "Time-honored recipes built on hand-ground spice and slow simmering.",
+    title: "Butter Chicken",
+    img: "https://slice-menu-assets-prod.imgix.net/production/55361858-0814-4edd-8ca1-3c65a2c9198f/1790843167_37eaa11c31?fit=crop&w=4000&h=2500",
+    description:
+      "A White Tiger signature: Chicken simmered in a creamy tomato-based sauce. $18.99",
   },
   {
     key: "chefSpecials",
-    title: "Chef Specials",
-    description: "Rotating dishes shaped by season and the chef's own instincts.",
+    title: "Butter Chicken Momo",
+    img: "https://slice-menu-assets-prod.imgix.net/production/55361858-0814-4edd-8ca1-3c65a2c9198f/1790843168_454bcbdc49?fit=crop&w=4000&h=2500",
+    description:
+      "Phenomenal, buttered pan-fried dumplings slowly Simmered in creamy butter sauce. $14.99",
   },
   {
     key: "freshIngredients",
-    title: "Fresh Ingredients",
-    description: "Sourced daily — nothing sits, nothing is rushed.",
+    title: "Lamb Tikka Pizza",
+    img: "https://slice-menu-assets-prod.imgix.net/production/55361858-0814-4edd-8ca1-3c65a2c9198f/1790843174_5897179827?fit=crop&w=4000&h=2500",
+    description:
+      "Tikka masala sauce, soft tender lamb meat, onion, green pepper, garnish with cilantro. From $16.99",
   },
   {
     key: "houseFavorites",
-    title: "House Favorites",
-    description: "The dishes our regulars order before they've opened the menu.",
+    title: "Steam Momo (dumpling)",
+    img: "https://slice-menu-assets-prod.imgix.net/production/55361858-0814-4edd-8ca1-3c65a2c9198f/1790843165_36d0c0cae3?fit=crop&w=4000&h=2500",
+    description:
+      "Freshly made filling with chicken, veggies perfectly steamed to retain juiciness. From $12.99.",
   },
 ] as const;
 
@@ -87,8 +96,8 @@ export function SignatureDishes() {
           <div className="lg:sticky lg:top-28">
             <SectionHeading
               eyebrow="From Our Kitchen"
-              title="Signature dishes worth returning for."
-              subtitle="Five pillars of the menu, each built with the same obsessive attention — whether it's a pizza crust or a curry that's simmered for hours."
+              title="The dishes everyone comes back for."
+              subtitle="A first taste of the menu: tandoor-fired pizza, slow-simmered curries, and the Himalayan comfort food that makes White Tiger unmistakable."
             />
             <Link
               href="/menu"
@@ -110,7 +119,7 @@ export function SignatureDishes() {
               >
                 <div className="relative h-28 w-28 shrink-0 overflow-hidden rounded-xl sm:h-36 sm:w-36">
                   <Image
-                    src={image.src}
+                    src={dish.img}
                     alt={image.alt}
                     fill
                     sizes="144px"

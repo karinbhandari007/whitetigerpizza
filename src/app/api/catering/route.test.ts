@@ -12,7 +12,7 @@ function makeRequest(body: unknown) {
 const validPayload = {
   name: "Jordan Blake",
   email: "jordan@example.com",
-  phone: "4165551234",
+  phone: "703743291",
   eventDate: "2099-01-01",
   eventTime: "18:00",
   eventType: "Birthday Party",
@@ -30,7 +30,9 @@ describe("POST /api/catering", () => {
   });
 
   it("returns 400 with field errors for an invalid payload", async () => {
-    const response = await POST(makeRequest({ ...validPayload, email: "not-an-email", name: "" }));
+    const response = await POST(
+      makeRequest({ ...validPayload, email: "not-an-email", name: "" }),
+    );
     const data = await response.json();
     expect(response.status).toBe(400);
     expect(data.success).toBe(false);

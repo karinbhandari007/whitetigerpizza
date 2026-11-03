@@ -11,9 +11,9 @@ describe("MenuPage", () => {
     ).toBeInTheDocument();
   });
 
-  it("renders all 11 required menu categories", () => {
+  it("renders every menu category", () => {
     render(<MenuPage />);
-    expect(menuCategories).toHaveLength(11);
+    expect(menuCategories).toHaveLength(13);
     for (const category of menuCategories) {
       expect(screen.getByRole("heading", { name: category.title })).toBeInTheDocument();
     }
