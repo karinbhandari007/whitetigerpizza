@@ -212,7 +212,7 @@ export const menuCategories: MenuCategory[] = [
         ["Vegetarian"],
       ),
       item(
-        "Pari Puri",
+        "Pani Puri",
         "$7.99",
         "Flour balls fried until crispy, filled with spiced potato, peas. Served with a spiced dipping liquified sauce. (Popular Street snack)",
         ["Vegetarian"],
@@ -758,7 +758,7 @@ export const menuCategories: MenuCategory[] = [
         "Rice pudding, sweet & creamy & garnish with nuts.",
         ["Vegetarian"],
       ),
-      item("Ney Style Cheesecake", "$5.99", "New York-style cheesecake."),
+      item("Ney Style Cheesecake", "$5.99", "Ney Style Cheesecake"),
       item("Limoncello", "$5.99", "Limoncello dessert."),
       item("Carrot cake", "$5.99", "Carrot cake."),
       item("Desi Pazookie", "$6.99", "Gulab jamun in vanilla ice cream.", [

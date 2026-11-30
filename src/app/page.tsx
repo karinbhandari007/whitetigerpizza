@@ -9,7 +9,7 @@ import { CateringCTA } from "@/components/sections/home/CateringCTA";
 import { VisitUs } from "@/components/sections/home/VisitUs";
 
 export const metadata: Metadata = {
-  title: "Premium Pizza & Indian Curry in Toronto",
+  title: "White Tiger Pizza & Curry - Premium Pizza & Indian Curry in Toronto",
   description:
     "White Tiger Pizza & Curry brings together handcrafted pizzas, authentic curries, premium ingredients, and warm hospitality in the heart of Toronto.",
 };
